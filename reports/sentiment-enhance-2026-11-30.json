@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-29T23:10:28.403Z",
+  "generatedAt": "2026-11-30T04:10:27.783Z",
   "totalRecords": 30,
   "beforeStats": {
     "positive": 0,
@@ -26,35 +26,35 @@
       "before": "neutral",
       "after": "positive",
       "method": "llm",
-      "reason": "作者表示获得35元立减金并说'太棒了吧'，语气开心满意"
+      "reason": "作者表示得到35元立减金并称'太棒了吧'，语气开心满意"
     },
     {
       "title": "工行 “升金有礼”奖励工银i豆 ⭐工商银行APP-搜“升金有礼” i豆可以换礼品...",
       "before": "neutral",
       "after": "positive",
       "method": "llm",
-      "reason": "作者分享工行奖励活动信息，语气积极，提醒用户可兑换礼品，属于分享好消息"
+      "reason": "作者分享工行奖励活动信息，语气积极，使用⭐等符号，属于分享好消息"
     },
     {
       "title": "工行13000i豆，记得领",
       "before": "neutral",
       "after": "positive",
       "method": "llm",
-      "reason": "作者提醒领取i豆，语气积极，属于分享好消息"
+      "reason": "提醒他人领取i豆，“记得领”带有积极分享好消息的语气"
     },
     {
       "title": "宝子们查收工银i豆积攒攻略！",
       "before": "neutral",
       "after": "positive",
       "method": "llm",
-      "reason": "作者以'宝子们'称呼并分享积攒攻略，语气积极热情，属于分享有用信息"
+      "reason": "以“宝子们”称呼并分享积攒攻略，语气积极热情，属分享好消息"
     },
     {
       "title": "工行i豆乐园，9月更新啦",
       "before": "neutral",
       "after": "positive",
       "method": "llm",
-      "reason": "语气积极，'更新啦'带有分享好消息的开心感"
+      "reason": "'更新啦'语气积极，分享新动态"
     }
   ]
 }
