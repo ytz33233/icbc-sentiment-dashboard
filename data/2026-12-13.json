@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-13",
-  "generatedAt": "2026-12-13 07:10",
+  "generatedAt": "2026-12-13 12:10",
   "fromHistory": true,
   "summary": {
     "total": 30,
@@ -218,7 +218,7 @@
   "dailyBrief": {
     "text": "今日（2026-12-13）无新增舆情，当前展示 30 条历史持续舆情（其中历史 30 条）。",
     "date": "2026-12-13",
-    "generatedAt": "2026-12-12T23:10:19.229Z"
+    "generatedAt": "2026-12-13T04:10:19.555Z"
   },
   "records": [
     {
@@ -1330,6 +1330,6 @@
       "sentimentMethod": "llm"
     }
   ],
-  "llmEnhancedAt": "2026-12-12T23:10:23.590Z",
+  "llmEnhancedAt": "2026-12-13T04:10:23.492Z",
   "llmEnhancedMethod": "rule-negative-preserved + llm-for-others"
 }
