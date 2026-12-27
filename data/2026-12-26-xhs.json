@@ -1,6 +1,6 @@
 {
   "reportDate": "2026-12-26",
-  "generatedAt": "2026-12-26 07:00",
+  "generatedAt": "2026-12-26 12:00",
   "fromHistory": false,
   "source": "xhs_repo",
   "summary": {
@@ -61,7 +61,7 @@
   "dailyBrief": {
     "text": "今日（2026-12-26）采集到 92 条小红书舆情，负面 0 条，高风险 0 条。",
     "date": "2026-12-26",
-    "generatedAt": "2026-12-26T23:00:19.163Z"
+    "generatedAt": "2026-12-27T04:00:18.236Z"
   },
   "records": [
     {
@@ -312,7 +312,7 @@
       "sentiment": "neutral",
       "riskLevel": "low",
       "title": "工行节气答题➕任务，拿下7026i豆（附答案）",
-      "content": "工行节气答题➕任务，拿下7026i豆（附答案）",
+      "content": "工行节气答题➕任务，拿下7026i豆（附��案）",
       "url": "https://www.xiaohongshu.com/explore/6b15fc2b000000000901ac6d",
       "author": "美满",
       "status": "已发布",
